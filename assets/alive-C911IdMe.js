@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BLXQ4ufn.js";var t=e({wildlife:()=>n}),n={now:null};export{n,t};
